@@ -1,0 +1,1 @@
+Add genuine screenshots of the running app and its CRUD operations to this folder before submitting.
